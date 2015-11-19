@@ -1,1 +1,0 @@
-[l10n and i18n](l10n and i18n)
