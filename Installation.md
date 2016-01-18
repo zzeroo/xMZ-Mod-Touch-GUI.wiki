@@ -5,7 +5,7 @@
 
 Zunächst müssen die nötigen Tools, Programme und Bibliotheken installiert werden.
 
-    apt-get install -qq -y git autoconf build-essential valac libgtk-3-dev libgee-0.8-dev
+    apt-get install -qq -y git autoconf build-essential valac libgtk-3-dev libgee-dev
 
 ### aus den Quellen übersetzen
 
